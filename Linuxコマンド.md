@@ -5,3 +5,7 @@
 - psコマンドの結果から特定のフィールドを取得
 
       ps aux | grep XXXX | cut -d"," -f 3
+
+- ldd
+
+- man 3
