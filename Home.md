@@ -10,6 +10,7 @@
 - [シェルスクリプト](https://github.com/mmrnbs/mmrnbs/wiki/%E3%82%B7%E3%82%A7%E3%83%AB%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88)
 # C/C++
 - [C](https://github.com/mmrnbs/mmrnbs/wiki/C)
-- Eclipseで開発(c_eclipse
+- [コードレビュー観点](https://github.com/mmrnbs/mmrnbs/wiki/Code-Review-Check-List)
+- Eclipseで開発(c_eclipse)
 # Python
 
