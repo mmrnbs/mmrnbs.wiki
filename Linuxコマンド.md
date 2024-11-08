@@ -9,3 +9,7 @@
 - ldd
 
 - man 3
+
+- コマンドでcrontabにエントリを追加
+
+      (crontab -l; echo "*/5 * * * * /path/to/script") | crontab -
