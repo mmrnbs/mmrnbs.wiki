@@ -1,4 +1,14 @@
 # Tips
+## ビルド時のwarningを抑制する
+
+    #pragma GCC diagnostic ignored "<警告の種別>"
+    /*
+      抑制対象の処理
+    */
+    #pragma GCC diagnostic warning "<警告の種別>"
+
+<警告の種別>の例: -Wformat-overflow
+
 ## スレッドIDを printf で出力する
 
     ostringstream id;
@@ -13,6 +23,8 @@
     
     errno = EINVAL;
     printf("%d, %s\n", errno, strerror(erno));
+
+- errnoはライブラリ関数コール前に0で初期化し、呼び出して使い終わった後も0で初期化する。
 
 ## ナノ秒単位で時刻を取得する
 
@@ -42,3 +54,27 @@
           ts.tv_nsec
           );
     }
+
+## 実行バイナリのパスを出力する
+
+    #include<linux/limits.h>
+    #include<unistd.h>
+
+    char path[PATH_MAX + 1];
+    char link[100];
+    snprintf(link, 100, "/proc/%d/exe", getpid());
+    readlink(link, path, PATH_MAX);
+    printf("bin_path = %s\n", path);
+
+## カバレッジ計測(gcov/lcov)
+- ビルド時に `-coverage` オプションを付与する
+- 最適化オプションは `-O0` とする
+- ビルドすると `.gcno` ファイルが生成される
+- 実行すると `.gcda` ファイルが生成される
+- カバレッジを調べるには、`gcov xxxx.gcda` を実行する  
+    →`.gcov` ファイル（テキスト形式）が生成されるので、詳細はそちらを確認する
+- lcov実行コマンド
+    ```
+    lcov -c -d . -o lcov.info
+    genhtml lcov.info -o ./html
+    ```
