@@ -1,14 +1,9 @@
-1. 好きな食べ物は？
-1. 最近ハマっていることは？
-1. 子どもの頃の夢は？
-1. 休日の過ごし方は？
-1. 自分を一言で表すと？
-1. 仕事で大切にしていることは？
-1. 好きな言葉・座右の銘は？
-1. 人となりや考え方が見えるテーマ。
-1. 行ってみたい場所は？
-1. 学生時代の部活・サークルは？
-1. 実はこんな特技があります！
-![2014-01-02_07-43-44](https://github.com/user-attachments/assets/05720783-3d58-4175-b85b-12e4d3e12b83)
-![2013-08-11_12-08-34](https://github.com/user-attachments/assets/fb180f16-705c-48f1-9db9-aa9af2c2577e)
+<img width="799" height="533" alt="0001" src="https://github.com/user-attachments/assets/54615e90-394a-478f-b5f0-5b5efe13d687" />
 
+<img width="799" height="533" alt="0002" src="https://github.com/user-attachments/assets/7687185c-8552-443e-85a9-86873b08d3f0" />
+
+<img width="480" height="480" alt="0003" src="https://github.com/user-attachments/assets/6abea4fb-5b83-4b61-bf25-b79bcac836e1" />
+
+<img width="540" height="540" alt="0004" src="https://github.com/user-attachments/assets/8402c8dd-32a3-4f5d-a584-e74767d728b8" />
+
+<img width="720" height="720" alt="0005" src="https://github.com/user-attachments/assets/088cfa0a-5a92-4180-8309-79af0186cebd" />
