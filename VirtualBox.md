@@ -2,7 +2,8 @@
 
 1. ゲストOS(Linux)上で下記コマンドを実行する。
     ```
-    sudo dd if=/dev/zero of=zero bs=4k \rm zero
+    sudo dd if=/dev/zero of=zero bs=4k
+    rm zero
     ```
 
 1. Windowsのコマンドプロンプトで下記コマンドを実行する
