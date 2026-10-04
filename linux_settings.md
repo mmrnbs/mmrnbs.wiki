@@ -22,7 +22,7 @@
     # 各コマンド実行ごとにhistory保存
     PROMPT_COMMAND='history -a'
 
-## パッケージのインストール
+## パッケージのインストール(Ubuntuを想定)
     sudo apt update
     sudo apt upgrade
     sudo apt install \
@@ -149,12 +149,12 @@
 ### グループ追加（一般ユーザで実行できるようにする）
     sudo usermod -aG docker <ユーザ名>
 
-## Guest Addition のインストール
 
+# VirtualBoxの場合の設定
+## Guest Addition のインストール
 メニューからGuest Additionsのディスクを挿入し、マウント先のインストールスクリプト(.sh)をsudoで実行する。
 
 ## VirtualBoxでの共有フォルダ設定
-
 デフォルトだとマウントしたディレクトリが一般ユーザでは書き込みできないため、グループ追加する。
 
     sudo usermod -aG vboxsf <ユーザ名>
