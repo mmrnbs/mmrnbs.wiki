@@ -48,6 +48,7 @@
       cifs-utils \
       python3 \
       gedit \
+      gparted \
       ibus-mozc \
       tmux \
       ripgrep \
