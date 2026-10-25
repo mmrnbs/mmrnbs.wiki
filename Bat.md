@@ -1,7 +1,7 @@
 # 指定フォルダをバックアップ
 バッチファイルは SJIS, CRLF で作成すること。
 ```
-@echo
+@echo off
 setlocal enabledelayedexpansion
 
 for /f "tokens=1-4 delims=/ " %%a in ('date /t') do (
